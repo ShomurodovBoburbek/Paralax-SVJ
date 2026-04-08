@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced 3D Parallax Lamborghini Aventador SVJ</title>
+    <link rel="stylesheet" href="paralax.css">
+</head>
+<body>
+    <div id="particles"></div>
+    <div class="scene" id="scene">
+        <div class="card-wrapper" id="card-wrapper">
+            <!-- Dynamic 3D floor shadow -->
+            <div class="card-shadow" id="shadow"></div>
+            
+            <div class="card" id="card">
+                <!-- Visuals that need clipping -->
+                <div class="card-visuals">
+                    <!-- Inner Parallax Layer -->
+                    <div class="card-bg" id="card-bg"></div>
+                    
+                    <!-- Advanced Glare/Holographic Layer -->
+                    <div class="glare" id="glare"></div>
+                    <div class="shine" id="shine"></div>
+                </div>
+
+                <!-- Floating Elements (Text/Logo) -->
+                <div class="card-content">
+                    <h2 class="title">AVENTADOR</h2>
+                    <h1 class="subtitle">SVJ</h1>
+                    <div class="badge">V12 770 CV</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="paralax.js"></script>
+</body>
+</html>
